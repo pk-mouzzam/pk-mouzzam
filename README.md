@@ -1,6 +1,14 @@
 <h1 align="center">WordPress & Shopify Development</h1>
 <p align="center">Responsive websites, e-commerce stores, and front-end development.</p>
-<p align="center"><a href="#selected-work">Selected work</a> · <a href="#what-i-build">What I build</a></p>
+<p align="center"><a href="#code-and-case-studies">Code and case studies</a> · <a href="#selected-work">Selected work</a> · <a href="#what-i-build">What I build</a></p>
+
+## Code and case studies
+
+| Project | What's inside |
+| --- | --- |
+| [Elementor Blog Grid](https://github.com/pk-mouzzam/elementor-blog-grid) | Responsive WordPress REST API widget with featured images, pagination, and setup instructions. [Live demo](https://pk-mouzzam.github.io/elementor-blog-grid/). |
+| [Shopify Dawn Mobile Add to Cart](https://github.com/pk-mouzzam/shopify-dawn-product-section) | Mobile Liquid section that uses Dawn's existing product form and current selection. [Mobile demo](https://pk-mouzzam.github.io/shopify-dawn-product-section/). |
+| [Organi PK Case Study](https://github.com/pk-mouzzam/organipk-case-study) | WordPress and WooCommerce work covering the finger millet guide, product discovery, and blog structure. |
 
 ## Selected work
 
