@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1 align="center">WordPress & Shopify Development</h1>
+<p align="center">Responsive websites, e-commerce stores, and front-end development.</p>
+<p align="center"><a href="#selected-work">Selected work</a> · <a href="#what-i-build">What I build</a></p>
 
-<!--
-**pk-mouzzam/pk-mouzzam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Selected work
 
-Here are some ideas to get you started:
+| Project | Platform | My work |
+| --- | --- | --- |
+| [Organi PK](https://organipk.com/) | WordPress · WooCommerce | Product and educational content for a finger millet brand, with on-page SEO and a dynamic blog setup. |
+| [Angels Everywhere](https://angelseverywhere.shop/) | Shopify · Dawn | Dawn storefront customization and a checkout review for fulfillment requirements. |
+| [Walking in Love Journey](https://walkinginlovejourney.com/) | WordPress · Elementor | Responsive nonprofit website work with clearer navigation to the journey and prayer sections. |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- **WordPress websites** with Elementor layouts, reusable sections, and templates clients can edit.
+- **WooCommerce and Shopify storefronts** with product pages, collection layouts, and checkout configuration.
+- **Custom front-end sections** in HTML, CSS, and JavaScript, with a focus on responsive layouts, accessibility, and loading performance.
